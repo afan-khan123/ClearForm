@@ -1,52 +1,48 @@
-# ClearForm AI
+# ClearForm
 
-Understand any document. In any language. Without the confusion.
+A simple, easy-to-use PDF document reader.
 
 ## Features
-- PDF and TXT upload (up to 10 MB; text extraction for PDFs)
-- Paste text directly
-- AI overview with key points, action items, and explicit deadlines
-- Plain-language simplification
-- Translation/explanation in English, Urdu, Arabic, Spanish, French, and Hindi
-- Ask questions grounded in the supplied document
-- Responsive React interface
+- Upload PDF documents directly from your device
+- Drag and drop PDF files
+- Read PDFs directly in your browser
+- Open documents in a new browser tab
+- Remove a document and upload another
+- Simple, responsive interface
 
 ## Requirements
-- Node.js 18+
-- A Gemini API key
+- A modern web browser
+- Node.js 18+ (if running through the Vite development server)
 
 ## Run locally
-1. Extract this folder.
+
+1. Download or clone this repository.
 2. Open a terminal in the project folder.
 3. Install dependencies:
+
    ```bash
    npm install
    ```
-4. Create `.env` from `.env.example` and add your Gemini API key:
-   ```env
-   GEMINI_API_KEY=your_key
-   GEMINI_MODEL=gemini-2.0-flash
-   PORT=3001
-   ```
-5. Start the app:
+
+4. Start the development server:
+
    ```bash
    npm run dev
    ```
-6. Open http://localhost:5173
 
-## Production build
-```bash
-npm run build
-npm start
-```
-The Express server serves the `dist` folder and the `/api` endpoints. Deploy as a Node web service that supports both static frontend assets and API routes. For a split Vercel deployment, configure an Express-compatible serverless function or deploy the server separately and set the frontend API base URL accordingly.
+5. Open http://localhost:5173 in your browser.
 
-## Privacy and safety
-- Uploaded files are held in memory and are not written to disk by this app.
-- Extracted text is sent to Google's Gemini API when you request analysis. Review Google's API terms and privacy settings before using sensitive documents.
-- The app does not save document content in a database.
-- AI output can be wrong. Verify dates, amounts, obligations, and important decisions against the original document. This is not legal, medical, immigration, or financial advice.
-- Scanned/image-only PDFs are not OCR'd in this MVP; use a text-based PDF or paste extracted text.
+## How to use
+1. Open ClearForm.
+2. Click **Choose PDF** or drag and drop a PDF into the upload area.
+3. Read the document in the built-in PDF viewer.
+4. Use **Open in New Tab** to view it separately.
+5. Click **Remove PDF** to select another document.
 
-## Hackathon demo
-Try the built-in Scholarship letter, Rental agreement, and Job offer samples. These make it possible to demo the workflow without uploading private documents.
+## Privacy
+- PDF files are displayed locally in the browser.
+- The current version does not send documents to an AI service or store them on a backend.
+- Documents are not saved by ClearForm after the page is closed.
+
+## Current version
+ClearForm is currently a lightweight PDF reader. AI document explanations, translations, and question-answering are not included in this version.
