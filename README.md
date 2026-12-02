@@ -5,44 +5,33 @@ A simple, easy-to-use PDF document reader.
 ## Features
 - Upload PDF documents directly from your device
 - Drag and drop PDF files
-- Read PDFs directly in your browser
+- Read PDF documents directly in your browser
 - Open documents in a new browser tab
 - Remove a document and upload another
-- Simple, responsive interface
+- Clean and responsive interface
 
 ## Requirements
-- A modern web browser
-- Node.js 18+ (if running through the Vite development server)
+- A modern web browser (Google Chrome, Microsoft Edge, Firefox, etc.)
 
-## Run locally
-
+## How to Run
 1. Download or clone this repository.
-2. Open a terminal in the project folder.
-3. Install dependencies:
+2. Open the downloaded project folder.
+3. Find the `index.html` file.
+4. Double-click `index.html` to open ClearForm in your browser.
+5. Start uploading and reading PDF documents!
 
-   ```bash
-   npm install
-   ```
-
-4. Start the development server:
-
-   ```bash
-   npm run dev
-   ```
-
-5. Open http://localhost:5173 in your browser.
-
-## How to use
-1. Open ClearForm.
-2. Click **Choose PDF** or drag and drop a PDF into the upload area.
-3. Read the document in the built-in PDF viewer.
-4. Use **Open in New Tab** to view it separately.
-5. Click **Remove PDF** to select another document.
+## How to Use
+1. Click **Choose PDF** to select a document.
+2. Alternatively, drag and drop a PDF into the upload area.
+3. Read your document using the built-in PDF viewer.
+4. Click **Open in New Tab** to view it separately.
+5. Click **Remove PDF** to upload another document.
 
 ## Privacy
-- PDF files are displayed locally in the browser.
-- The current version does not send documents to an AI service or store them on a backend.
-- Documents are not saved by ClearForm after the page is closed.
+- PDF files are displayed locally in your browser.
+- Documents are not sent to an AI service or uploaded to a backend.
+- ClearForm does not store uploaded documents.
+- Your document is removed from the reader when you remove it or close the page.
 
-## Current version
-ClearForm is currently a lightweight PDF reader. AI document explanations, translations, and question-answering are not included in this version.
+## Current Version
+ClearForm is currently a lightweight PDF reader
